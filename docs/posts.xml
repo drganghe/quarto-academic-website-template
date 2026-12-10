@@ -10,12 +10,12 @@
 <atom:link href="https://purushottammohanty.github.io/posts.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <image>
-<url>https://quarto.org/quarto.png</url>
+<url>https://purushottammohanty.github.io/files/profiles/profilephoto1.jpg</url>
 <title>Home</title>
 <link>https://purushottammohanty.github.io/posts.html</link>
 </image>
 <generator>quarto-1.5.57</generator>
-<lastBuildDate>Sat, 05 Feb 2022 18:30:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Feb 2022 05:00:00 GMT</lastBuildDate>
 <item>
   <title>Web Scraping Publications from Google Scholar</title>
   <dc:creator>Purushottam Mohanty</dc:creator>
@@ -507,7 +507,7 @@ font-style: inherit;">bind_rows</span>(df_final)</span></code></pre></div>
  ]]></description>
   <category>R</category>
   <guid>https://purushottammohanty.github.io/posts/2022-02-06-google-scholar-scraping.html</guid>
-  <pubDate>Sat, 05 Feb 2022 18:30:00 GMT</pubDate>
+  <pubDate>Sun, 06 Feb 2022 05:00:00 GMT</pubDate>
   <media:content url="https://purushottammohanty.github.io/files/images/google_scholar_logo.png" medium="image" type="image/png" height="24" width="144"/>
 </item>
 <item>
@@ -917,7 +917,7 @@ font-style: inherit;">200</span></span></code></pre></div>
  ]]></description>
   <category>Python</category>
   <guid>https://purushottammohanty.github.io/posts/2022-01-18-gcp-translate.html</guid>
-  <pubDate>Mon, 17 Jan 2022 18:30:00 GMT</pubDate>
+  <pubDate>Tue, 18 Jan 2022 05:00:00 GMT</pubDate>
   <media:content url="https://purushottammohanty.github.io/files/images/Google_Translate_logo.png" medium="image" type="image/png" height="144" width="144"/>
 </item>
 </channel>

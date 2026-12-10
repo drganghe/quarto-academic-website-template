@@ -1,71 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://drganghe.github.io/quarto-academic-website-template/posts.html</loc>
-    <lastmod>2025-05-09T23:41:17.169Z</lastmod>
-  </url>
-  <url>
-    <loc>https://drganghe.github.io/quarto-academic-website-template/publications.html</loc>
-    <lastmod>2025-05-09T23:27:28.082Z</lastmod>
-  </url>
-  <url>
-    <loc>https://drganghe.github.io/quarto-academic-website-template/projects.html</loc>
-    <lastmod>2025-05-09T23:27:28.082Z</lastmod>
-  </url>
-  <url>
-    <loc>https://drganghe.github.io/quarto-academic-website-template/posts/news-title/index.html</loc>
-    <lastmod>2025-05-09T23:27:28.079Z</lastmod>
-  </url>
-  <url>
-    <loc>https://drganghe.github.io/quarto-academic-website-template/posts/paper-title/index.html</loc>
-    <lastmod>2025-05-09T23:27:28.082Z</lastmod>
-  </url>
-  <url>
-    <loc>https://drganghe.github.io/quarto-academic-website-template/teaching.html</loc>
-    <lastmod>2025-05-09T23:27:28.083Z</lastmod>
-  </url>
-  <url>
-    <loc>https://drganghe.github.io/quarto-academic-website-template/contact.html</loc>
-    <lastmod>2025-02-08T02:43:14.168Z</lastmod>
-  </url>
-  <url>
-    <loc>https://drganghe.github.io/quarto-academic-website-template/posts/event-title/index.html</loc>
-    <lastmod>2025-05-09T23:27:28.079Z</lastmod>
-  </url>
-  <url>
-    <loc>https://drganghe.github.io/quarto-academic-website-template/index.html</loc>
-    <lastmod>2025-05-10T00:03:44.033Z</lastmod>
-  </url>
-  <url>
-    <loc>https://drganghe.github.io/quarto-academic-website-template/people.html</loc>
-    <lastmod>2025-05-09T23:27:28.078Z</lastmod>
-  </url>
-  <url>
-    <loc>https://drganghe.github.io/quarto-academic-website-template/posts/2022-02-06-google-scholar-scraping.html</loc>
-    <lastmod>2025-05-09T23:30:15.277Z</lastmod>
-  </url>
-  <url>
-    <loc>https://purushottammohanty.github.io/index.html</loc>
-    <lastmod>2025-05-10T00:28:56.951Z</lastmod>
-  </url>
-  <url>
     <loc>https://purushottammohanty.github.io/posts.html</loc>
-    <lastmod>2025-05-09T23:41:17.169Z</lastmod>
+    <lastmod>2026-12-10T06:12:02.000Z</lastmod>
   </url>
   <url>
-    <loc>https://purushottammohanty.github.io/publications.html</loc>
-    <lastmod>2025-05-09T23:30:15.280Z</lastmod>
+    <loc>https://purushottammohanty.github.io/posts/2022-02-06-google-scholar-scraping.html</loc>
+    <lastmod>2026-12-10T06:12:02.000Z</lastmod>
   </url>
   <url>
     <loc>https://purushottammohanty.github.io/posts/2022-01-18-gcp-translate.html</loc>
-    <lastmod>2025-05-09T23:30:15.277Z</lastmod>
+    <lastmod>2026-12-10T06:12:02.000Z</lastmod>
   </url>
   <url>
-    <loc>https://purushottammohanty.github.io/teaching.html</loc>
-    <lastmod>2025-05-09T23:30:15.280Z</lastmod>
-  </url>
-  <url>
-    <loc>https://purushottammohanty.github.io/projects.html</loc>
-    <lastmod>2025-05-09T23:30:15.280Z</lastmod>
+    <loc>https://purushottammohanty.github.io/index.html</loc>
+    <lastmod>2026-12-10T06:12:02.000Z</lastmod>
   </url>
 </urlset>
