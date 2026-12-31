@@ -1,29 +1,30 @@
-# Andrew Stephen Fletcher Website Template
+# andrewstephenfletcher.com
 
-Welcome! This is my personal website based on a template using [Quarto](https://quarto.org/). You can easily fork, edit, and publish your site with just a few steps.
+My personal website: a blog about what I'm learning in AI safety, plus side projects. Built with [Quarto](https://quarto.org/).
 
-## 🚀 Quick Start
+## Structure
 
-1. **Star** this repository to bookmark it for future reference.  
-1. **Fork** this repository and rename it to `YourGitHubUserName.github.io`.  
-1. **Update** the `_quarto.yml` file to configure your site’s basic settings.  
-1. **Add or edit content** in the following files and folders:
-   - `/posts/` – posts about publications, news, events  
-   - `teaching.qmd` – teaching information  
-   - `projects.yml` – research or other projects  
-   - `people.qmd` and `/people/` – team or collaborators  
-   - `/files/` - profiles, images, pdfs, and includes 
-1. [**Render and preview**](https://quarto.org/docs/websites/) your site locally.  
-1. [**Publish**](https://quarto.org/docs/publishing/github-pages.html) your site using GitHub Pages (make sure [configuring](https://quarto.org/docs/publishing/images/gh-pages-docs-dir.png) your GitHub repository to publish from the `docs` directory, not the `root` folder).  
-1. **Refine and polish** your content and design as needed.  
-1. ✅ Enjoy your new website!
+- `index.qmd`: home page
+- `blog/posts/<post-name>/index.qmd`: blog posts, each with its own images and research notebooks
+- `projects/`: project pages
+- `_quarto.yml`: site settings, including the list of pages that get built
+- `styles.css`: styling
+- `references.bib`: shared bibliography
 
-## 🛠 Requirements
+Notebooks are kept next to the posts they support, but are not published on the site.
 
-- Install [Quarto](https://quarto.org/docs/get-started/)
-- Learn the basics from the [official Quarto documentation](https://quarto.org/docs/guide/)
-- Try publishing the site *before* making major changes to confirm it runs correctly
+## Working on the site
 
-## 📚 More Examples & Tips
+Requires [Quarto](https://quarto.org/docs/get-started/) and [uv](https://docs.astral.sh/uv/).
 
-- [Quarto Academic Site Examples and Tips](https://drganghe.github.io/quarto-academic-site-examples.html)
+```bash
+uv sync                          # install Python dependencies
+uv run quarto preview            # preview locally
+uv run quarto publish gh-pages   # build and publish
+```
+
+The live site is served from the `gh-pages` branch.
+
+## Credits
+
+Originally based on the [Quarto academic website template](https://github.com/drganghe/quarto-academic-website-template) by Gang He.

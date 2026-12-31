@@ -5,6 +5,8 @@
 # The directory where Quarto builds the website (if you are publishing manually)
 /_site/
 /docs/
+# Supporting files left behind when rendering a single page
+*_files/
 
 # --- Python & uv ---
 # The virtual environment folder created by uv

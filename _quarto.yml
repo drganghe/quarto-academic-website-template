@@ -2,12 +2,15 @@ project:
   type: website
   resources:
     - CNAME
-
-output-dir: docs
-
-render:
-  - "*.qmd"
-  - "!notebooks/"
+  # Only these pages are built, so research notebooks stay unpublished.
+  render:
+    - index.qmd
+    - 404.qmd
+    - blog/index.qmd
+    - blog/posts/*/index.qmd
+    - projects/*.qmd
+    # Not ready yet: remove this line to publish it.
+    - "!projects/greggs-gravity-map.qmd"
 
 jupyter: python3
 
